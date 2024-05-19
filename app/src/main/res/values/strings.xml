@@ -1,0 +1,10 @@
+<resources>
+    <string name="app_name">Pass-Task3A-The-Medallists</string>
+
+    <string name="country">Australia</string>
+    <string name="IOC">AUS</string>
+    <string name="total">30</string>
+
+    <string name="nav">Last Clicked</string>
+
+</resources>
